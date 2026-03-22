@@ -1,0 +1,7 @@
+{
+  "name": "BudChat",
+  "description": "BudChat: A real-time private chat application with emoji reactions, voice messages, and media sharing.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
